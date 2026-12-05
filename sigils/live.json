@@ -1,6 +1,6 @@
 {
   "brightness": {
-    "cipherforest": 1,
+    "cipherforest": 0.99,
     "vizdoom-rl": 0.62,
     "athena": 0.55,
     "legit": 0.55
